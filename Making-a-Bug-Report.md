@@ -7,9 +7,10 @@ IF, all of that is up to date, you should then make a Bug Report.
 
 ### What does my Bug Report need?
 Your bug report needs these items:
-1. Spotify/Spicetify Version
-2. Spotify HTML/CSS files when the Issue is **ACTIVELY** happening
-3. Screenshot of the entire Console
+1. The country you are from (Spotify doesn't work in some countries, and my extension has issues with VPNs, this is IMPORTANT)
+2. Spotify/Spicetify Version
+3. Spotify HTML/CSS files when the Issue is **ACTIVELY** happening
+4. Screenshot of the entire Console
 
 If your Bug Report **DOES NOT** have these items, it will be deleted. This is temporary, there will be an update in the near future where all of this will be simplified and will only require you clicking a button.<br>
 **Let's cover how to get each one**:
