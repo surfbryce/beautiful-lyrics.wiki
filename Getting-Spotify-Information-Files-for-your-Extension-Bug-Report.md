@@ -1,5 +1,5 @@
 ## Getting your Spotify/Spicetify Information
-Beautiful Lyrics has its own built-in shortcut for easily getting this Information, just press ***"Shift + B + L + I"***. Once pressed, it will be copied to your Clipboard, you can paste this in its respective section of the Bug Report. If you see a red notification, please screenshot it and make a bug-report for it.
+Beautiful Lyrics has its own built-in shortcut for easily getting this Information, just press ***"Shift + B + L + I"***. **Once pressed, it will be copied to your Clipboard, you can paste this in its respective section of the Bug Report**. If you see a red notification, please screenshot it and make a bug-report for it.
 
 ## Getting your Spotify HTML/CSS Files
 Beautiful Lyrics also has its own built-in shortcuts for these as well, **upon pressing these Shortcuts their respective files WILL be saved to your Downloads folder**, here is what to do for both:
